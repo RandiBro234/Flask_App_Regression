@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hasil Regresi Linear</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Hasil Regresi Linear</h1>
+        <p>Dataset: <strong>{{ filename }}</strong></p>
+    </header>
+
+    <section class="card">
+        <h2>Ringkasan Model</h2>
+        <p><strong>Persamaan:</strong> ŷ = {{ slope|round(4) }} * X + {{ intercept|round(4) }}</p>
+        <p><strong>Intercept (β₀):</strong> {{ intercept }}</p>
+        <p><strong>Slope (β₁):</strong> {{ slope }}</p>
+        <p><strong>R²:</strong> {{ r2|round(4) }}</p>
+        <p><strong>Kolom X:</strong> {{ x_column }}</p>
+        <p><strong>Kolom Y:</strong> {{ y_column }}</p>
+    </section>
+
+    <section class="card">
+        <h2>Visualisasi Scatter & Garis Regresi</h2>
+        <div class="plot-container">
+            <img src="{{ url_for('static', filename=plot_path) }}" alt="Regression Plot">
+        </div>
+    </section>
+
+    <section class="card">
+        <a href="{{ url_for('index') }}" class="btn-secondary">Kembali ke Halaman Utama</a>
+    </section>
+
+    <footer>
+        <p>&copy; {{ year }} Manual Linear Regression</p>
+    </footer>
+</div>
+</body>
+</html>
