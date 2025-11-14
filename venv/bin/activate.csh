@@ -9,7 +9,7 @@ alias deactivate 'test $?_OLD_VIRTUAL_PATH != 0 && setenv PATH "$_OLD_VIRTUAL_PA
 # Unset irrelevant variables.
 deactivate nondestructive
 
-setenv VIRTUAL_ENV '/mnt/c/PENS ANJAY/SEMESTER 3/PEMROGRAMAN 3/flask_regression_app/venv'
+setenv VIRTUAL_ENV '/mnt/c/Users/LENOVO/OneDrive/Documents/KULIAH COYYY/SEMESTER 3/Pemrograman 3/Flask_App_Regression/venv'
 
 set _OLD_VIRTUAL_PATH="$PATH"
 setenv PATH "$VIRTUAL_ENV/"bin":$PATH"

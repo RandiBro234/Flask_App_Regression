@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV '/mnt/c/PENS ANJAY/SEMESTER 3/PEMROGRAMAN 3/flask_regression_app/venv'
+set -gx VIRTUAL_ENV '/mnt/c/Users/LENOVO/OneDrive/Documents/KULIAH COYYY/SEMESTER 3/Pemrograman 3/Flask_App_Regression/venv'
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/"bin $PATH

@@ -1,5 +1,5 @@
 #!/bin/sh
-'''exec' "/mnt/c/PENS ANJAY/SEMESTER 3/PEMROGRAMAN 3/flask_regression_app/venv/bin/python3" "$0" "$@"
+'''exec' "/mnt/c/Users/LENOVO/OneDrive/Documents/KULIAH COYYY/SEMESTER 3/Pemrograman 3/Flask_App_Regression/venv/bin/python3" "$0" "$@"
 ' '''
 # -*- coding: utf-8 -*-
 import re
